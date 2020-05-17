@@ -1,6 +1,6 @@
 
 
-# This document holds the information about the API's provided by the ```mlbd-auth-service-spring```
+## This document holds the information about the API's provided by the ```mlbd-auth-service-spring```
 
 
 <details>
@@ -17,7 +17,7 @@
 * Request Token
 * SNS Login
 * SNS code Login
-<details>
+</details>
 
 <details>
 <summary>Reset Password</summary>
