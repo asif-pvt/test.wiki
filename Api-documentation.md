@@ -21,6 +21,7 @@
 
 <details>
 <summary>Reset Password</summary>
+
 * Reset Password
 * Check Token
 * Reset Password change Password
