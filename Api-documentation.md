@@ -4,13 +4,13 @@
 
 
 <details>
-<summary> **Registration**    </summary>
+<summary> Registration</summary>
 
 * Registration
 </details>
 
 <details>
-<summary> **Login**    </summary>
+<summary>Login</summary>
 
 * Login
 * Refresh Token
@@ -19,7 +19,28 @@
 * SNS code Login
 <details>
 
+<details>
+<summary>Reset Password</summary>
+* Reset Password
+* Check Token
+* Reset Password change Password
 
+</details>
 
+<details>
+<summary>Email Verification</summary>
 
+* Email Verification
+* Check Token
+</details>
 
+<details>
+<summary>User </summary>
+
+* User Get By Id
+* Me
+* User Search
+* User Update
+* User Delete
+* User Toggle Delete Status
+</details>
