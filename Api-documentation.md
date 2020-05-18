@@ -95,18 +95,16 @@ _Request body: x-www-form-urlencoded_
 
 _Response _   
 
-`_{_   `
-    `_"access_token":  `
- 
- `"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX25hbWUiOiJhc2lmLnJuYSsxQGdtYWlsLmNvbSIsInNjb3BlIjpbInJlYWQiLCJ3cml0ZSJdLCJpZCI6MywiZXhwIjoxNTg5Nzg2MDIxLCJhdXRob3JpdGllcyI6WyJBRE1JTiJdLCJqdGkiOiJlYWFmZjdhYi0yOThiLTQ4NTEtOTdmNS0yM2U1NjY1NDY3ZmMiLCJjbGllbnRfaWQiOiJ3ZWJhcHAifQ.T4UBC_EwbAinLJ7M0k6JQXHp3oKhh0x52AD2nyRPNCUULGv-YeOBzyWn54TTip7lnEaiJJCUUk1RbzArkKdlf4xgYgyE2NyQTGJYxzg9urtV-JbFZpbffEB0xILCWR31Xj-KwHivu81uOPKcM8z9gpLOs6cQ7HkMOd8eFzBAdRcYeNGZyGF4Tbs4RVXRdnPZrpL8Abdhh_C8B8jAkdTbqu1SxWqiLfJ_1vkZkL9G7QI6wuCUMUwO99FLY82zRxUl6n9s7ND2PvscyXkWQVD5L8E5kfUUCoc8u04V4HXe-D1EepRpL72QGy8LcD1irt5ZmpM9bCneQ9z5udCK3wDKAA",_   `
-    `_"token_type": "bearer",_   `
-    `_"refresh_token":  "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX25hbWUiOiJhc2lmLnJuYSsxQGdtYWlsLmNvbSIsInNjb3BlIjpbInJlYWQiLCJ3cml0ZSJdLCJhdGkiOiJlYWFmZjdhYi0yOThiLTQ4NTEtOTdmNS0yM2U1NjY1NDY3ZmMiLCJpZCI6MywiZXhwIjoxNTkxNTEwNDIxLCJhdXRob3JpdGllcyI6WyJBRE1JTiJdLCJqdGkiOiIxZWJlMjVlOS1iMmUxLTRlYTYtOWI1Yi1lYTU0NzBhMWRjYmQiLCJjbGllbnRfaWQiOiJ3ZWJhcHAifQ.P7F4SSaNsXNda8NH-4hCkYFYhRph5kYyNOCvzxTd_YE_TWlu5J7ZXNaS1gwqvLCnuUyEjfdqDyM38SpuYz9MmCj2sritsww7gSM87EUDUV45fGxkGu30lEhpjjo-Uxgs07s1dF9OHtGkyat8MFr9S9mVx_2O7SFAwKAp19SR62CABCqyOw2eRnUFtggLbZiO7MCtvB_uDHRRBeJ4IOAXndWrbDhnhOvWc74jMDppfAvabVyeAW9gBirXhfCautZINIVA1vJn-u3nX9OH1f87v1XCHooL1JifAVqFF2oBij2JZhzI0CKJyVdNQcdIbmmY7ukJirkbRHwvV0hJtOfQtg",_   `
-    `_"expires_in": 3599,_   `
-    `_"scope": "read write",_   `
-    `_"id": 3,_   `
-    `_"authorities": [_   `
-        `_"ADMIN"_   `
-    `_],_    `
-    `_"user_name": "test@sekai-lab-bd.com",_   `
-    `_"jti": "eaaff7ab-298b-4851-97f5-23e5665467fc"_   `
-`_}_`
+`{`
+    `"access_token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX25hbWUiOiJhc2lmLnJuYSsxQGdtYWlsLmNvbSIsInNjb3BlIjpbInJlYWQiLCJ3cml0ZSJdLCJpZCI6MywiZXhwIjoxNTg5Nzg2MDIxLCJhdXRob3JpdGllcyI6WyJBRE1JTiJdLCJqdGkiOiJlYWFmZjdhYi0yOThiLTQ4NTEtOTdmNS0yM2U1NjY1NDY3ZmMiLCJjbGllbnRfaWQiOiJ3ZWJhcHAifQ.T4UBC_EwbAinLJ7M0k6JQXHp3oKhh0x52AD2nyRPNCUULGv-YeOBzyWn54TTip7lnEaiJJCUUk1RbzArkKdlf4xgYgyE2NyQTGJYxzg9urtV-JbFZpbffEB0xILCWR31Xj-KwHivu81uOPKcM8z9gpLOs6cQ7HkMOd8eFzBAdRcYeNGZyGF4Tbs4RVXRdnPZrpL8Abdhh_C8B8jAkdTbqu1SxWqiLfJ_1vkZkL9G7QI6wuCUMUwO99FLY82zRxUl6n9s7ND2PvscyXkWQVD5L8E5kfUUCoc8u04V4HXe-D1EepRpL72QGy8LcD1irt5ZmpM9bCneQ9z5udCK3wDKAA",`
+    `"token_type": "bearer",`
+    `"refresh_token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX25hbWUiOiJhc2lmLnJuYSsxQGdtYWlsLmNvbSIsInNjb3BlIjpbInJlYWQiLCJ3cml0ZSJdLCJhdGkiOiJlYWFmZjdhYi0yOThiLTQ4NTEtOTdmNS0yM2U1NjY1NDY3ZmMiLCJpZCI6MywiZXhwIjoxNTkxNTEwNDIxLCJhdXRob3JpdGllcyI6WyJBRE1JTiJdLCJqdGkiOiIxZWJlMjVlOS1iMmUxLTRlYTYtOWI1Yi1lYTU0NzBhMWRjYmQiLCJjbGllbnRfaWQiOiJ3ZWJhcHAifQ.P7F4SSaNsXNda8NH-4hCkYFYhRph5kYyNOCvzxTd_YE_TWlu5J7ZXNaS1gwqvLCnuUyEjfdqDyM38SpuYz9MmCj2sritsww7gSM87EUDUV45fGxkGu30lEhpjjo-Uxgs07s1dF9OHtGkyat8MFr9S9mVx_2O7SFAwKAp19SR62CABCqyOw2eRnUFtggLbZiO7MCtvB_uDHRRBeJ4IOAXndWrbDhnhOvWc74jMDppfAvabVyeAW9gBirXhfCautZINIVA1vJn-u3nX9OH1f87v1XCHooL1JifAVqFF2oBij2JZhzI0CKJyVdNQcdIbmmY7ukJirkbRHwvV0hJtOfQtg",`
+    `"expires_in": 3599,`
+    `"scope": "read write",`
+    `"id": 3,`
+    `"authorities": [`
+        `"ADMIN"`
+    `],`
+    `"user_name": "asif.rna+1@gmail.com",`
+    `"jti": "eaaff7ab-298b-4851-97f5-23e5665467fc"`
+`}`
