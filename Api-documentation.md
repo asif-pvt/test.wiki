@@ -54,4 +54,21 @@ _URL_   `POST /v1/Registration`
 |Content-Type |  application/json||
 
 
+_Request Body: raw_
+
+`{`
+	`"email": "test@sekai-lab-bd.com",`
+	`"phone":"",`
+	`"password": "test1234",`
+	`"redirect_url":"http://localhost:8080/v1/check-token",`
+	`"role_type":"CUSTOMER",`
+	`"user_meta": {`
+		`"first_name": "eA",`
+		`"last_name": "jdhfjdf",`
+		`"dob": "2020-03-11"`
+		`}`
+`}`
+
+Response 
+
 
