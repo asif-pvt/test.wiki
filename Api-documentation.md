@@ -49,7 +49,9 @@
 **Registration**   
 _URL_   `POST /v1/Registration`
 
-
+|Header                  | Value              | Description|
+|------------------------|--------------------|------------|
+|Content-Type |  application/json||
 
 
 
