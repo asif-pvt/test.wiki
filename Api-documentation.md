@@ -184,3 +184,94 @@ _Response_
 
 
 ***
+
+**SNS Login**
+
+_URL_ `POST /v1/login/sns`
+
+
+|Header                  | Value              | Description|
+|------------------------|--------------------|------------|
+|Content-Type |  application/json||
+
+
+
+_Request Body: raw_
+
+```
+{
+	"oauth_client_id":"webapp",
+	"oauth_client_secret":"password",
+	"provider":"TWITTER",
+	"access_token":"1062572473-791VPxDjRa9bAvti7mUJGKheeTuOAS5vJzNo6Xb",
+	"token_secret": "eDcr5w1ljhWtQ7GgNlDsfWjhoAPfftTgAJt1aHgqdv1Qr"
+}
+``` 
+
+_Response_   
+ 
+```
+{
+    "access_token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX25hbWUiOm51bGwsInNjb3BlIjpbInJlYWQiLCJ3cml0ZSJdLCJpZCI6MywiZXhwIjoxNTg5NzkzMjMzLCJhdXRob3JpdGllcyI6WyJBRE1JTiJdLCJqdGkiOiI3NGFkYjI1Yi0zZWNlLTQzM2YtODM3OC1hMDUzMTFjOGJkNzUiLCJjbGllbnRfaWQiOiJ3ZWJhcHAifQ.Vw7kB3OFa5qp5ViRYWNK0MsWVA7JFcRDy4JEdW0-G6x74fVoiT36SzJ97Mqf6zd7-whcJH7r3Rk-1kdKy_6V1iDv3vBwHDwC6UYXhHdI4thRXW4zrk36kFq_7Maj8Gz4CKtSK68eqpsCpPhOU1WIc10BfCqM1opjziyUMiIBXlF573RpJehGCtmJIiCTxmoo5Ce5POD-XGeqR--lBw7vh9HiihzOWtNhu6KNTErl_cFWI4BJVxMpDjmFbRMlc1Wi-jaK2UUfcG6DaE_GL_Va-j-BcyLf0abKZR1ET-QKEeyf3sAHP7k-6QUQQhEmnJBhS5N14IyWVXCDEQc5kdQsog",
+    "token_type": "bearer",
+    "refresh_token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX25hbWUiOm51bGwsInNjb3BlIjpbInJlYWQiLCJ3cml0ZSJdLCJhdGkiOiI3NGFkYjI1Yi0zZWNlLTQzM2YtODM3OC1hMDUzMTFjOGJkNzUiLCJpZCI6MywiZXhwIjoxNTkxNTE3NjAwLCJhdXRob3JpdGllcyI6WyJBRE1JTiJdLCJqdGkiOiIxNWE3ZmIyZS00NWY5LTQxOTAtYmVlZi1kZGRmN2ZmYzQ2ZmQiLCJjbGllbnRfaWQiOiJ3ZWJhcHAifQ.k5r62N-JpRa34QQj_H3LL0NIxDvugPuyno_TGBN8jxWTVdsl7KioG2Yw8pf7kvYetfn7K9uKii9GtBmK1hOhvc70CVspAhpdF2pIuKwzGfKQKTB4uKR2nfAt-xhzlT_EDyZBg5-e9sey7qY7seE_bXrtLnwTteKsPBYRyybjATU-EPag0Nfqw-Twqgswm-YSTKaMjB3aCZjD8cYWxDOPmiJRtzTcNQFcHlCeOefg4kErC4FaZQQZGWpEmRPnK9iCAvc9IQmxAalBl9ut4D3wPtBU5iRL081C-F0WdwB5_pSteRoSex4rQiyHiSkRi75q99uGXMGVl5FhMfze7GnUew",
+    "expires_in": 3599,
+    "scope": "read write",
+    "id": 3,
+    "authorities": [
+        "ADMIN"
+    ],
+    "user_name": null,
+    "jti": "74adb25b-3ece-433f-8378-a05311c8bd75"
+}
+```
+
+***
+
+**SNS Code Login**
+
+_URL_ `POST /v1/login/sns/code`
+
+
+|Header                  | Value              | Description|
+|------------------------|--------------------|------------|
+|Content-Type |  application/json||
+
+
+
+_Request Body: raw_
+
+```
+{
+	"oauth_client_id":"webapp",
+	"oauth_client_secret":"password",
+	"provider":"TWITTER",
+	"code" : "",
+	"redirect_uri": "",
+	"request_token":"GKY3zgAAAAAA6VyEAAABcdpXYt8",
+	"token_secret": "9P2PUzj9ImQxRETHrl76zlEskcEmz9ve",
+	"verifier":"VMEntLdvMcfif5DaTOjNBzy1ERxGbeNy"
+}
+``` 
+
+_Response_   
+ 
+```
+{
+    "access_token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX25hbWUiOm51bGwsInNjb3BlIjpbInJlYWQiLCJ3cml0ZSJdLCJpZCI6MywiZXhwIjoxNTg5NzkzMjMzLCJhdXRob3JpdGllcyI6WyJBRE1JTiJdLCJqdGkiOiI3NGFkYjI1Yi0zZWNlLTQzM2YtODM3OC1hMDUzMTFjOGJkNzUiLCJjbGllbnRfaWQiOiJ3ZWJhcHAifQ.Vw7kB3OFa5qp5ViRYWNK0MsWVA7JFcRDy4JEdW0-G6x74fVoiT36SzJ97Mqf6zd7-whcJH7r3Rk-1kdKy_6V1iDv3vBwHDwC6UYXhHdI4thRXW4zrk36kFq_7Maj8Gz4CKtSK68eqpsCpPhOU1WIc10BfCqM1opjziyUMiIBXlF573RpJehGCtmJIiCTxmoo5Ce5POD-XGeqR--lBw7vh9HiihzOWtNhu6KNTErl_cFWI4BJVxMpDjmFbRMlc1Wi-jaK2UUfcG6DaE_GL_Va-j-BcyLf0abKZR1ET-QKEeyf3sAHP7k-6QUQQhEmnJBhS5N14IyWVXCDEQc5kdQsog",
+    "token_type": "bearer",
+    "refresh_token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX25hbWUiOm51bGwsInNjb3BlIjpbInJlYWQiLCJ3cml0ZSJdLCJhdGkiOiI3NGFkYjI1Yi0zZWNlLTQzM2YtODM3OC1hMDUzMTFjOGJkNzUiLCJpZCI6MywiZXhwIjoxNTkxNTE3NjAwLCJhdXRob3JpdGllcyI6WyJBRE1JTiJdLCJqdGkiOiIxNWE3ZmIyZS00NWY5LTQxOTAtYmVlZi1kZGRmN2ZmYzQ2ZmQiLCJjbGllbnRfaWQiOiJ3ZWJhcHAifQ.k5r62N-JpRa34QQj_H3LL0NIxDvugPuyno_TGBN8jxWTVdsl7KioG2Yw8pf7kvYetfn7K9uKii9GtBmK1hOhvc70CVspAhpdF2pIuKwzGfKQKTB4uKR2nfAt-xhzlT_EDyZBg5-e9sey7qY7seE_bXrtLnwTteKsPBYRyybjATU-EPag0Nfqw-Twqgswm-YSTKaMjB3aCZjD8cYWxDOPmiJRtzTcNQFcHlCeOefg4kErC4FaZQQZGWpEmRPnK9iCAvc9IQmxAalBl9ut4D3wPtBU5iRL081C-F0WdwB5_pSteRoSex4rQiyHiSkRi75q99uGXMGVl5FhMfze7GnUew",
+    "expires_in": 3599,
+    "scope": "read write",
+    "id": 3,
+    "authorities": [
+        "ADMIN"
+    ],
+    "user_name": null,
+    "jti": "74adb25b-3ece-433f-8378-a05311c8bd75"
+}
+```
+
+***
+
+**Reset Password**
