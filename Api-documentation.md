@@ -46,3 +46,10 @@
 * User Toggle Delete Status
 </details>
 
+**Registration**   
+`POST /v1/Registration`
+
+
+
+
+
