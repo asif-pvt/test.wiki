@@ -275,3 +275,89 @@ _Response_
 ***
 
 **Reset Password**
+
+_URL_ `POST /v1/reset-password`
+
+
+|Header                  | Value              | Description|
+|------------------------|--------------------|------------|
+|Content-Type |  application/json||
+
+
+
+_Request Body: raw_
+
+```
+{
+	"email":"test@sekai-lab-bd.com",
+	"redirect_url":"http://localhost:8080/v1/check-token"
+}
+``` 
+
+_Response_   
+ 
+```
+HTTP STATUS 201 Created
+```
+
+***
+
+**Check Token**
+
+_URL_ `GET /v1/check-token`
+
+
+_Request param_
+
+```
+token : token_value
+``` 
+
+_Response_   
+ 
+```
+{
+    "id": 15,
+    "username": "mahfujrasif",
+    "email": "mahfujasif+3@gmail.com",
+    "phone": null,
+    "enabled": true,
+    "email_verified": true,
+    "profile_complete": true,
+    "role_type": [
+        "CUSTOMER"
+    ]
+}
+```
+
+***
+
+**Reset Password change Password**
+
+_URL_ `PUT /v1/reset-password`
+
+|Header                  | Value              | Description|
+|------------------------|--------------------|------------|
+|Content-Type |  application/json||
+
+_Request param_
+
+```
+token : token_value
+``` 
+
+_Request Body: raw_
+
+```
+{
+	"password": "test1234"
+}
+``` 
+
+_Response_   
+ 
+```
+HTTP STATUS 200 Ok 
+```
+
+***
