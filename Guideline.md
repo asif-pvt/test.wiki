@@ -20,3 +20,12 @@ SNS Registration/login is available with the following providers
 * TWITTER
 * INSTAGRAM
 * YAHOO JAPAN
+
+Use [Login configuration](https://github.com/asif-pvt/test/wiki/Configurations#login-configuration) to customize user login
+
+
+User can perform CRUD to himself only, to allow other user use this [configuration](https://github.com/asif-pvt/test/wiki/Configurations#user-configuration)
+
+User can change password. [Configure here] whether to send email or call back or both during reset password.
+
+ 
