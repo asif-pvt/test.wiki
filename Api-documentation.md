@@ -361,3 +361,108 @@ HTTP STATUS 200 Ok
 ```
 
 ***
+
+**Email Verification**
+
+_URL_ `POST /v1/email-verification`
+
+
+|Header                  | Value              | Description|
+|------------------------|--------------------|------------|
+|Content-Type |  application/json||
+
+
+
+_Request Body: raw_
+
+```
+{
+	"email":"test@sekai-lab-bd.com",
+	"redirect_url":"http://localhost:8080/v1/check-token"
+}
+``` 
+
+_Response_   
+ 
+```
+HTTP STATUS 201 Created
+```
+
+***
+
+**User Get By Id**
+
+_URL_ `GET /v1/accounts/{{id}}`
+
+
+_Response_   
+ 
+```
+{
+    "id": 2,
+    "username": null,
+    "email": "admin@sekai-lab-bd.com",
+    "phone": "0123",
+    "enabled": true,
+    "email_verified": true,
+    "profile_complete": true,
+    "role_type": [
+        "ADMIN"
+    ],
+    "account_expired": false,
+    "credentials_expired": false,
+    "account_locked": false,
+    "user_meta": {
+        "first_name": "a",
+        "last_name": "dfdf",
+        "dob": 1583863200000,
+        "created_at": 1588246010000,
+        "created_by": 0,
+        "updated_at": 1588246010000,
+        "updated_by": 0
+    }
+}
+```
+
+***
+**Me**   
+
+_URL_ `GET /v1/accounts/me`
+
+
+|Header                  | Value              | Description|
+|------------------------|--------------------|------------|
+|Authorization |  bearer access_token_value||
+ 
+
+_Response_   
+ 
+```
+{
+    "id": 2,
+    "username": null,
+    "email": "admin@sekai-lab-bd.com",
+    "phone": "0123",
+    "enabled": true,
+    "email_verified": true,
+    "profile_complete": true,
+    "role_type": [
+        "ADMIN"
+    ],
+    "account_expired": false,
+    "credentials_expired": false,
+    "account_locked": false,
+    "user_meta": {
+        "first_name": "a",
+        "last_name": "dfdf",
+        "dob": 1583863200000,
+        "created_at": 1588246010000,
+        "created_by": 0,
+        "updated_at": 1588246010000,
+        "updated_by": 0
+    }
+}
+```
+
+
+***
