@@ -5,7 +5,8 @@
     * email
     * phone
     * provider_id
-To make email and phone mandatory set `registration.mandatory.parameters=phone,email`. 
+
+To make email and phone mandatory set `registration.mandatory.parameters=phone,email`. With this setting during regitration user must provide email and phone number while username and provider_id remains optional.
 
 1. **Loginconfiguration** :jnjnjf
 
