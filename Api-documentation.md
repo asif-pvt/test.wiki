@@ -464,5 +464,197 @@ _Response_
 }
 ```
 
+***
+
+**User Search**   
+
+_URL_ `POST /v1/accounts`
+
+
+|Header                  | Value              | Description|
+|------------------------|--------------------|------------|
+|Content-Type |  application/json||
+|Authorization |  bearer access_token_value||
+
+_Request Param_
+
+```
+size: 10
+page: 1
+sort: id, asc
+```
+
+_Request Body: raw_
+
+```
+{
+	"role_type": "CUSTOMER",
+	"account": {
+	
+	},
+	"user_meta": {
+		
+		
+	}
+	
+}
+``` 
+
+_Response_   
+ 
+```
+{
+    "content": [
+        {
+            "id": 16,
+            "username": null,
+            "email": "test@sekai-lab-bd.com",
+            "phone": null,
+            "enabled": true,
+            "email_verified": true,
+            "profile_complete": true,
+            "role_type": [
+                "CUSTOMER"
+            ],
+            "account_expired": false,
+            "credentials_expired": false,
+            "account_locked": false,
+            "user_meta": {
+                "first_name": "a",
+                "last_name": "dfdf",
+                "dob": 1583863200000
+            }
+        },
+        {
+            "id": 1,
+            "username": null,
+            "email": "test1@sekai-lab-bd.com",
+            "phone": null,
+            "enabled": true,
+            "email_verified": true,
+            "profile_complete": true,
+            "role_type": [
+                "CUSTOMER"
+            ],
+            "account_expired": false,
+            "credentials_expired": false,
+            "account_locked": false,
+            "user_meta": {
+                "first_name": "a",
+                "last_name": "dfdf",
+                "dob": 1583863200000
+            }
+        }
+    ],
+    "pageable": {
+        "sort": {
+            "sorted": false,
+            "unsorted": true
+        },
+        "offset": 0,
+        "page_size": 20,
+        "page_number": 0,
+        "unpaged": false,
+        "paged": true
+    },
+    "total_pages": 1,
+    "total_elements": 2,
+    "last": true,
+    "size": 20,
+    "number": 0,
+    "first": true,
+    "number_of_elements": 2,
+    "sort": {
+        "sorted": false,
+        "unsorted": true
+    }
+}
+```
 
 ***
+
+**User Update**
+
+_URL_ `PUT /v1/accounts/{{id}}`
+
+
+|Header                  | Value              | Description|
+|------------------------|--------------------|------------|
+|Content-Type |  application/json||
+|Authorization |  bearer access_token_value||
+
+
+_Request Body: raw_
+
+```
+{
+    "email": "ssdddddss@ddd.ccc",
+    "role": "CUSTOMER",
+    "enabled": false,
+    "user_meta": {
+    	"last_name":"nddfusunu"
+    }
+}
+``` 
+
+_Response_   
+ 
+```
+{
+    "id": 3,
+    "username": null,
+    "email": "ssdddddss@ddd.ccc",
+    "phone": null,
+    "enabled": false,
+    "email_verified": true,
+    "profile_complete": true,
+    "role_type": [
+        "CUSTOMER"
+    ]
+}
+```
+
+***
+
+**User Delete**
+
+_URL_ `DELETE /v1/accounts/{{id}}`
+
+
+|Header                  | Value              | Description|
+|------------------------|--------------------|------------|
+|Authorization |  bearer access_token_value||
+
+
+_Response_   
+ 
+```
+HTTP Status 204 No Content
+```
+
+***
+
+**User Toggle Delete Status**
+
+_URL_ `PATCH /v1/accounts/{{id}}`
+
+
+|Header                  | Value              | Description|
+|------------------------|--------------------|------------|
+|Content-Type |  application/json||
+|Authorization |  bearer access_token_value||
+
+
+_Request Body: raw_
+
+```
+{
+    "enabled": true
+}
+``` 
+
+_Response_   
+ 
+```
+
+```
