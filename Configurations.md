@@ -1,6 +1,8 @@
 This project allows customization through different configuration properties in `src\main\resources\application.properties`
 
-#### **Registration configuration** : At least one of the following unique parameters are supposed to be mandatory during registration.
+#### **Registration configuration** 
+
+At least one of the following unique parameters are supposed to be mandatory during registration.
     * username
     * email
     * phone
@@ -18,7 +20,8 @@ In the properties file update `Account management` section to provide default va
 
 ***
 
-#### **Login configuration** : Allow user to login with phone or email by setting `login.parameters=phone,email`. 
+#### **Login configuration**
+Allow user to login with phone or email by setting `login.parameters=phone,email`. 
 
 
 ***
