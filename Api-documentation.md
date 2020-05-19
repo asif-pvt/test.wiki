@@ -46,7 +46,7 @@
 * User Toggle Delete Status
 </details>
 
-**Registration**   
+#### **Registration**   
 _URL_   `POST /v1/Registration`
 
 |Header                  | Value              | Description|
