@@ -1,6 +1,6 @@
 This project allows customization through different configuration properties in `src\main\resources\application.properties`
 
-1. **Registration configuration** : At least one of the following unique parameters are supposed to be mandatory during registration.
+**Registration configuration** : At least one of the following unique parameters are supposed to be mandatory during registration.
     * username
     * email
     * phone
@@ -18,12 +18,12 @@ In the properties file update `Account management` section to provide default va
 
 ***
 
-2. **Login configuration** : Allow user to login with phone or email by setting `login.parameters=phone,email`. 
+**Login configuration** : Allow user to login with phone or email by setting `login.parameters=phone,email`. 
 
 
 ***
 
-3. **User Configuration** Use `User management` to configure user actions.
+**User Configuration** : Use `User management` to configure user actions.
 Add Comma separated role list who can access user search API to search any user.
 example `user.management.search-api-permission=ADMIN,CUSTOMER`
 
@@ -31,7 +31,7 @@ Similarly set update and delete API permission can be set.
 
 ***
 
-3. **Reset password**
+**Reset password** : 
 `reset.password.send.email` : Send reset password email with default template if true, ignore if false or empty.
 `reset.password.callback.url` : Call back to business application when user requests reset password, ignore if empty
 
