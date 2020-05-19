@@ -36,6 +36,7 @@ Similarly set update and delete API permission can be set.
 
 #### **Reset password Configuration** : 
 `reset.password.send.email` : Send reset password email with default template if true, ignore if false or empty.
+
 `reset.password.callback.url` : Call back to business application when user requests reset password, ignore if empty
 
 ***
