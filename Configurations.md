@@ -8,7 +8,7 @@
 
 To make email and phone mandatory set `registration.mandatory.parameters=phone,email`. With this setting during registration user must provide email and phone number while username and provider_id remains optional.
 
-To send verification email during set `registration.verification.email=true`
+To send verification email after registration set `registration.verification.email=true`
 
 To get user registration information in callback set your callback url in `registration.callback.url`
 
@@ -18,5 +18,19 @@ In the properties file update `Account management` section to provide default va
 
 ***
 
-2. **Login configuration** :jnjnjf
+2. **Login configuration** : Allow user to login with phone or email by setting `login.parameters=phone,email`. 
+
+***
+
+3. **User Configuration** Use `User management` to configure user actions.
+Add Comma separated role list who can access user search API to search any user.
+example `user.management.search-api-permission=ADMIN,CUSTOMER`
+
+Similarly set update and delete API permission can be set.
+
+***
+
+3. **Reset password**
+`reset.password.send.email` : Send reset password mail with default template if true, ignore if false or empty
+
 
