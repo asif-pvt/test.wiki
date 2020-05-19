@@ -12,7 +12,7 @@ After running the project `oauth_client_details`, `accounts`, `roles` and `role_
 Accounts table stores only basic information, to store additional user information please add new tables, then add the table name in `role` table with associate roles. For example check `src\main\resources\scripts\business_seeder.sql` file.
 
 
-Now that our database is prepared to hold all necessary use information, we can register new user. Registration process can be customized using [Registration configuration](https://github.com/asif-pvt/test/wiki/Configurations#registration-configuration)
+Now that our database is prepared to hold all necessary user information, we can register new user. Registration process can be customized using [Registration configuration](https://github.com/asif-pvt/test/wiki/Configurations#registration-configuration)
 
 SNS Registration/login is available with the following providers
 * FACEBOOK
