@@ -7,3 +7,7 @@ After running the project `oauth_client_details`, `accounts`, `roles` and `role_
 * **roles** This table contains role details. 
 
 * **role_users** This table is used to map `accounts` table with `roles`. 
+
+
+Accounts table stores only basic information, to store additional user information please add new tables, then add the table name in `role` table with associate roles. For example check `src\main\resources\scripts\business_seeder.sql` file.
+
