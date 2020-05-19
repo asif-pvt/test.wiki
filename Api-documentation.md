@@ -656,5 +656,16 @@ _Request Body: raw_
 _Response_   
  
 ```
-
+{
+    "id": 3,
+    "username": null,
+    "email": "ssdddddss@ddd.ccc",
+    "phone": null,
+    "enabled": true,
+    "email_verified": true,
+    "profile_complete": true,
+    "role_type": [
+        "CUSTOMER"
+    ]
+}
 ```
