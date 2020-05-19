@@ -2,7 +2,7 @@ After running the project `oauth_client_details`, `accounts`, `roles` and `role_
 
 * **oauth_client_details** : This table contains [Oauth2](https://oauth.net/code/) client information. Please insert values accordingly. `client_id` and `client_secret` will be used to login to this system.
 
-* **accounts** This table contains presumably common account attributes such as `email`, `email_verified` etc.
+* **accounts** This table contains presumably common account attributes such as `id`, `user_name`, `email`, `email_verified` etc.
 
 * **roles** This table contains role details. 
 
@@ -10,4 +10,6 @@ After running the project `oauth_client_details`, `accounts`, `roles` and `role_
 
 
 Accounts table stores only basic information, to store additional user information please add new tables, then add the table name in `role` table with associate roles. For example check `src\main\resources\scripts\business_seeder.sql` file.
+
+
 
