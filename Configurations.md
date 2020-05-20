@@ -31,7 +31,7 @@ Use `User management` to configure user actions.
 Add Comma separated role list who can access user search API to search any user.
 example `user.management.search-api-permission=ADMIN,CUSTOMER`
 
-Similarly set update and delete API permission can be set.
+Similarly update and delete API permission can be set.
 
 ***
 
