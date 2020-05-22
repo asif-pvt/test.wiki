@@ -279,7 +279,7 @@ _Request Body: raw_
 **Parameter**|**Example**|**Required**|**Description**
 :-----:|:-----:|:-----:|:-----:
 email|test@sekai-lab-bd.com|TRUE|Recovery email address
-redirect\_url|http://localhost:8080/v1/check-token|TRUE| 
+redirect\_url|http://localhost:8080/v1/check-token|TRUE|Redirect user to reset password page   
 
 _Response_   
  
@@ -335,11 +335,9 @@ token : token_value
 
 _Request Body: raw_
 
-```
-{
-	"password": "test1234"
-}
-``` 
+**Parameter**|**Example**|**Required**|**Description**
+:-----:|:-----:|:-----:|:-----:
+password|test1234|TRUE|Regex pattern ^(?=.*?[a-zA-Z])(?=.*?\\d)[!-~]{8,100}$
 
 _Response_   
  
@@ -362,12 +360,10 @@ _URL_ `POST /v1/email-verification`
 
 _Request Body: raw_
 
-```
-{
-	"email":"test@sekai-lab-bd.com",
-	"redirect_url":"http://localhost:8080/v1/check-token"
-}
-``` 
+**Parameter**|**Example**|**Required**|**Description**
+:-----:|:-----:|:-----:|:-----:
+email|test@sekai-lab-bd.com|TRUE|The email to verify
+redirect\_url|http://localhost:8080/v1/check-token|TRUE|Redirect user to verification page
 
 _Response_   
  
@@ -473,19 +469,11 @@ sort: id, asc
 
 _Request Body: raw_
 
-```
-{
-	"role_type": "CUSTOMER",
-	"account": {
-	
-	},
-	"user_meta": {
-		
-		
-	}
-	
-}
-``` 
+**Parameter**|**Example**|**Required**|**Description**
+:-----:|:-----:|:-----:|:-----:
+role_type| |FALSE|Should provide for multi meta tabe
+account|"enabled ":  false,\ "email\_verified" :  true|FALSE| 
+user\_meta| "first\_name": "asif", \"last\_name": "rahman"|FALSE| 
 
 _Response_   
  
@@ -573,16 +561,16 @@ _URL_ `PUT /v1/accounts/{{id}}`
 
 _Request Body: raw_
 
-```
-{
-    "email": "ssdddddss@ddd.ccc",
-    "role": "CUSTOMER",
-    "enabled": false,
-    "user_meta": {
-    	"last_name":"nddfusunu"
-    }
-}
-``` 
+**Parameter**|**Example**|**Required**|**Description**
+:-----:|:-----:|:-----:|:-----:
+email| |FALSE| 
+phone| |FALSE| 
+username| |FALSE| 
+role| |FALSE| 
+user_meta|"user_meta": { "first_name": "mahfuj", "last_name": "asif", "dob": "2020-03-11" }|FALSE| 
+enabled| |FALSE| 
+email_verified| |FALSE| 
+profile_complete| |FALSE| 
 
 _Response_   
  
@@ -634,11 +622,9 @@ _URL_ `PATCH /v1/accounts/{{id}}`
 
 _Request Body: raw_
 
-```
-{
-    "enabled": true
-}
-``` 
+**Parameter**|**Example**|**Required**|**Description**
+:-----:|:-----:|:-----:|:-----:
+enabled| |TRUE|Disable(delete) or Enable a account
 
 _Response_   
  
