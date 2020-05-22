@@ -472,8 +472,8 @@ _Request Body: raw_
 **Parameter**|**Example**|**Required**|**Description**
 :-----:|:-----:|:-----:|:-----:
 role_type| |FALSE|Should provide for multi meta tabe
-account|"enabled ":  false,\ "email\_verified" :  true|FALSE| 
-user\_meta| "first\_name": "asif", \"last\_name": "rahman"|FALSE| 
+account|"enabled ":  false, "email_verified" :  true|FALSE| 
+user_meta| "first_name": "asif", "last_name": "rahman"|FALSE| 
 
 _Response_   
  
