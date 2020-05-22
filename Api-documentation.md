@@ -195,7 +195,7 @@ _Request Body: raw_
 :-----:|:-----:|:-----:|:-----:
 oauth\_client\_id| |TRUE|Oauth application id
 oauth\_client\_secret| |TRUE|Oauth application secret
-provider|GOOGLE |TRUE|Options: `GOOGLE`, `FACEBOOK`, `TWITTER`, `INSTAGRAM`, `YAHOO\_JAPAN`
+provider|GOOGLE |TRUE|Options: `GOOGLE`, `FACEBOOK`, `TWITTER`, `INSTAGRAM`, `YAHOO_JAPAN`
 access\_token| |TRUE|Oauth 1/Oauth 2 token
 token\_secret| |FALSE|Oauth 1 token secret
 
@@ -236,7 +236,7 @@ _Request Body: raw_
 :-----:|:-----:|:-----:|:-----:
 oauth\_client\_id| |TRUE|Oauth application id
 oauth\_client\_secret| |TRUE|Oauth application secret
-provider|GOOGLE|TRUE|Options: GOOGLE, FACEBOOK, TWITTER, INSTAGRAM, YAHOO\_JAPAN
+provider|GOOGLE|TRUE|Options: `GOOGLE`, `FACEBOOK`, `TWITTER`, `INSTAGRAM`, `YAHOO_JAPAN`
 code| |FALSE|Oauth 2 auth code
 redirect\_uri| |FALSE|Oauth 2 app redirect uri
 request\_token| |FALSE|Oauth 1 request token
@@ -276,12 +276,10 @@ _URL_ `POST /v1/reset-password`
 
 _Request Body: raw_
 
-```
-{
-	"email":"test@sekai-lab-bd.com",
-	"redirect_url":"http://localhost:8080/v1/check-token"
-}
-``` 
+**Parameter**|**Example**|**Required**|**Description**
+:-----:|:-----:|:-----:|:-----:
+email|test@sekai-lab-bd.com|TRUE|Recovery email address
+redirect\_url|http://localhost:8080/v1/check-token|TRUE| 
 
 _Response_   
  
