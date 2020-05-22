@@ -160,12 +160,10 @@ _URL_ `POST v1/login/request-token`
 
 _Request Body: raw_
 
-```
-{
-    "provider": "TWITTER",
-    "redirect_url" : "https://localhost:8080/v1/twitter/callback"
-}
-``` 
+| Parameter     | Example | Required | Description                                               |
+|---------------|---------|----------|-----------------------------------------------------------|
+| provider      |         | true     | Options: GOOGLE  FACEBOOK  TWITTER  INSTAGRAM YAHOO_JAPAN |
+| redirect_url  |         | true     | Oauth1 redirect url                                       | 
 
 _Response_   
  
