@@ -56,20 +56,15 @@ _URL_   `POST /v1/Registration`
 
 _Request Body: raw_
 
-```
-{
-	"email": "test@sekai-lab-bd.com",
-	"phone":"",
-	"password": "test1234",
-	"redirect_url":"http://localhost:8080/v1/check-token",
-	"role_type":"CUSTOMER",
-	"user_meta": {
-		"first_name": "a",
-		"last_name": "dfdf",
-		"dob": "2020-03-11"
-		}
-}
-``` 
+| Parameter    | Example                                                                               | Required                                                    | Description                                                         |
+|--------------|---------------------------------------------------------------------------------------|-------------------------------------------------------------|---------------------------------------------------------------------|
+| email        |                                                                                       | true when mentioned in `registration.mandatory.parameters ` | Regex pattern `^[+-.\\w]+@[-a-z0-9]+(\\.[-a-z0-9]+)*\\.[a-z]{2,6}$` |
+| phone        |                                                                                       | true when mentioned in `registration.mandatory.parameters`  |                                                                     |
+| username     |                                                                                       | true when mentioned in `registration.mandatory.parameters`  |                                                                     |
+| password     | test1234                                                                              | true                                                        | Regex pattern `^(?=.*?[a-zA-Z])(?=.*?\\d)[!-~]{8,100}$`             |
+| role_type    |                                                                                       | true                                                        |                                                                     |
+| user_meta    | "user_meta": { 		 "first_name": "mahfuj", 		 "last_name": "asif", 		 "dob": "2020-03-11" 		 } | false                                                       | User meta data.                                                     |
+| redirect_url |                                                                                       | false                                                       | Redirect uri to send verification email                             |
 
 _Response_   
 
