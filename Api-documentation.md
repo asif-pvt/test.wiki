@@ -63,7 +63,7 @@ _Request Body: raw_
 | username     |                                                                                       | true when mentioned in `registration.mandatory.parameters`  |                                                                     |
 | password     | test1234                                                                              | true                                                        | Regex pattern `^(?=.*?[a-zA-Z])(?=.*?\\d)[!-~]{8,100}$`             |
 | role_type    |                                                                                       | true                                                        |                                                                     |
-| user_meta    | "user_meta": { 		 "first_name": "mahfuj", 		 "last_name": "asif", 		 "dob": "2020-03-11" 		 } | false                                                       | User meta data.                                                     |
+| user_meta    | { 		 "first_name": "mahfuj", 		 "last_name": "asif", 		 "dob": "2020-03-11" 		 } | false                                                       | User meta data.                                                     |
 | redirect_url |                                                                                       | false                                                       | Redirect uri to send verification email                             |
 
 _Response_   
@@ -472,8 +472,8 @@ _Request Body: raw_
 **Parameter**|**Example**|**Required**|**Description**
 :-----:|:-----:|:-----:|:-----:
 role_type| |FALSE|Should provide for multi meta tabe
-account|"enabled ":  false, "email_verified" :  true|FALSE| 
-user_meta| "first_name": "asif", "last_name": "rahman"|FALSE| 
+account|{"enabled ":  false, "email_verified" :  true}|FALSE| 
+user_meta|{"first_name": "asif", "last_name": "rahman"}|FALSE| 
 
 _Response_   
  
@@ -567,7 +567,7 @@ email| |FALSE|
 phone| |FALSE| 
 username| |FALSE| 
 role| |FALSE| 
-user_meta|"user_meta": { "first_name": "mahfuj", "last_name": "asif", "dob": "2020-03-11" }|FALSE| 
+user_meta|"{ "first_name": "mahfuj", "last_name": "asif", "dob": "2020-03-11" }|FALSE| 
 enabled| |FALSE| 
 email_verified| |FALSE| 
 profile_complete| |FALSE| 
