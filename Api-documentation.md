@@ -160,10 +160,10 @@ _URL_ `POST v1/login/request-token`
 
 _Request Body: raw_
 
-| Parameter     | Example | Required | Description                                                          |
-|---------------|---------|----------|----------------------------------------------------------------------|
-| provider      |         | true     | Options: `GOOGLE`, `FACEBOOK`, `TWITTER`, `INSTAGRAM`, `YAHOO_JAPAN` |
-| redirect_url  |         | true     | Oauth1 redirect url                                                  | 
+| Parameter     | Example | Required | Description        |
+|---------------|---------|----------|--------------------|
+| provider      |         | true     | Options: `TWITTER` |
+| redirect_url  |         | true     | Oauth1 redirect url| 
 
 _Response_   
  
@@ -191,15 +191,13 @@ _URL_ `POST /v1/login/sns`
 
 _Request Body: raw_
 
-```
-{
-	"oauth_client_id":"webapp",
-	"oauth_client_secret":"password",
-	"provider":"TWITTER",
-	"access_token":"1062572473-791VPxDjRa9bAvti7mUJGKheeTuOAS5vJzNo6Xb",
-	"token_secret": "eDcr5w1ljhWtQ7GgNlDsfWjhoAPfftTgAJt1aHgqdv1Qr"
-}
-``` 
+**Parameter**|**Example**|**Required**|**Description**
+:-----:|:-----:|:-----:|:-----:
+oauth\_client\_id| |TRUE|Oauth application id
+oauth\_client\_secret| |TRUE|Oauth application secret
+provider| |TRUE|Options: `GOOGLE`, `FACEBOOK`, `TWITTER`, `INSTAGRAM`, `YAHOO\_JAPAN`
+access\_token| |TRUE|Oauth 1/Oauth 2 token
+token\_secret| |FALSE|Oauth 1 token secret
 
 _Response_   
  
