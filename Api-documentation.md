@@ -195,7 +195,7 @@ _Request Body: raw_
 :-----:|:-----:|:-----:|:-----:
 oauth\_client\_id| |TRUE|Oauth application id
 oauth\_client\_secret| |TRUE|Oauth application secret
-provider| |TRUE|Options: `GOOGLE`, `FACEBOOK`, `TWITTER`, `INSTAGRAM`, `YAHOO\_JAPAN`
+provider|GOOGLE |TRUE|Options: `GOOGLE`, `FACEBOOK`, `TWITTER`, `INSTAGRAM`, `YAHOO\_JAPAN`
 access\_token| |TRUE|Oauth 1/Oauth 2 token
 token\_secret| |FALSE|Oauth 1 token secret
 
@@ -232,18 +232,16 @@ _URL_ `POST /v1/login/sns/code`
 
 _Request Body: raw_
 
-```
-{
-	"oauth_client_id":"webapp",
-	"oauth_client_secret":"password",
-	"provider":"TWITTER",
-	"code" : "",
-	"redirect_uri": "",
-	"request_token":"GKY3zgAAAAAA6VyEAAABcdpXYt8",
-	"token_secret": "9P2PUzj9ImQxRETHrl76zlEskcEmz9ve",
-	"verifier":"VMEntLdvMcfif5DaTOjNBzy1ERxGbeNy"
-}
-``` 
+**Parameter**|**Example**|**Required**|**Description**
+:-----:|:-----:|:-----:|:-----:
+oauth\_client\_id| |TRUE|Oauth application id
+oauth\_client\_secret| |TRUE|Oauth application secret
+provider|GOOGLE|TRUE|Options: GOOGLE, FACEBOOK, TWITTER, INSTAGRAM, YAHOO\_JAPAN
+code| |FALSE|Oauth 2 auth code
+redirect\_uri| |FALSE|Oauth 2 app redirect uri
+request\_token| |FALSE|Oauth 1 request token
+token\_secret| |FALSE|Oauth 1 token secret
+verifier| |FALSE|Oauth 1 verifier
 
 _Response_   
  
