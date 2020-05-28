@@ -29,3 +29,8 @@ User can perform CRUD to himself only, to allow other user use this [configurati
 User can change password. [Configure here] whether to send email or call back or both during reset password.
 
  
+###**Summary**
+* Run the project which creates `oauth_client_details`, `accounts`, `roles` and `role_users` tables in database.
+* Create ```user meta tables``` to hold user meta information and provide role accordingly(by inserting user meta table name in role table).
+* Configure registration/login if needed.
+* Call APIs to Register, login or user CRUD.
